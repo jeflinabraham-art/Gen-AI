@@ -13,10 +13,10 @@ from src.loaders import load_documents, split_documents
 load_dotenv()
 
 # Specifies where your FAISS database will be saved.
-DEFAULT_VECTORSTORE_DIR = Path("data/vectorstore")
+DEFAULT_VECTORSTORE_DIR = Path("src/data/vectorstore")
 
 # Specifies where your uploaded PDF and DOCX files are stored.
-DEFAULT_DOCUMENTS_DIR = Path("data/documents")
+DEFAULT_DOCUMENTS_DIR = Path("src/data/documents")
 
 INDEX_NAME = "index"
 
@@ -31,7 +31,7 @@ def vectorstore_exists(persist_directory: str|Path   = DEFAULT_VECTORSTORE_DIR) 
 
 # It performs the complete indexing process:
 #     1. Loads documents.
-#     2. Counts source files.
+#     2. Counts unique source files.
 #     3. Splits documents into chunks.
 #     4. Generates embeddings.
 #     5. Creates a FAISS vector store.

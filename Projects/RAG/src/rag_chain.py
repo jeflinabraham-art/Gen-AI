@@ -11,7 +11,7 @@ from src.vector_store import format_docs, get_retriever, load_vectorstore
 
 load_dotenv()
 
-DEFAULT_PROMPT_PATH = Path("prompts/rag_prompt.txt")
+DEFAULT_PROMPT_PATH = Path("src/prompts/rag_prompt.txt")
 DEFAULT_CHAT_MODEL = "gemini-3.8-flash"
 
 
