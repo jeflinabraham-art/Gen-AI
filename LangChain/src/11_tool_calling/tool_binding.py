@@ -48,7 +48,7 @@ def main() -> None:
 
     response = llm_with_tools.invoke(query)
     print("Model Response:\n")
-    get_response_content(response)
+    print(response.content)
 
     print_separator()
 
